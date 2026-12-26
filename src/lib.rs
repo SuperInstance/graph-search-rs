@@ -641,7 +641,7 @@ mod tests {
         let h = |v: usize| {
             let r = v / 3;
             let c = v % 3;
-            ((2 - r) as f64 + (2 - c) as f64) as f64
+            (2 - r) as f64 + (2 - c) as f64
         };
         let dist = astar(&g, 0, 8, h).unwrap().unwrap();
         assert!((dist - 4.0).abs() < 1e-9);
