@@ -41,3 +41,11 @@ fn impossible_input_is_an_error() {
     assert_eq!(dijkstra(&big, 0), Err(GraphError::Overflow));
     assert_eq!(bellman_ford(&big, 0), Err(GraphError::Overflow));
 }
+
+#[test]
+fn negative_overflow_without_a_cycle_is_overflow() {
+    let mut g = Graph::new(3);
+    g.add_directed_edge(0, 1, -1e308).unwrap();
+    g.add_directed_edge(1, 2, -1e308).unwrap();
+    assert_eq!(bellman_ford(&g, 0), Err(GraphError::Overflow));
+}

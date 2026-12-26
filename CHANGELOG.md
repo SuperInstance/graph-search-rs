@@ -9,6 +9,7 @@ Breaking:
 Fixed:
 
 - A* could return a path that was too long with an admissible but inconsistent heuristic.
+- `bellman_ford` reports a path length that overflows as `Overflow`, not as a negative cycle.
 - `dfs` and `tarjan_scc` overflowed the stack on long paths.
 - Dijkstra now uses a binary heap.
 

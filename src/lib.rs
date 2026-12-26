@@ -264,13 +264,7 @@ pub fn bellman_ford(graph: &Graph, source: usize) -> Result<Vec<Option<f64>>, Gr
         for u in 0..n {
             for edge in &graph.adj[u] {
                 let Some(du) = dist[u] else { break };
-                let new_dist = sum(du, edge.weight);
-                // A sum that runs off the low end is a cycle, not a long path.
-                let new_dist = match new_dist {
-                    Err(e) if du + edge.weight > 0.0 => return Err(e),
-                    Err(_) => return Err(GraphError::NegativeCycle),
-                    Ok(v) => v,
-                };
+                let new_dist = sum(du, edge.weight)?;
                 if dist[edge.to].map_or(true, |old| new_dist < old) {
                     dist[edge.to] = Some(new_dist);
                     changed = true;
