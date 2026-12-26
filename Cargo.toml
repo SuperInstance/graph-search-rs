@@ -1,10 +1,11 @@
 [package]
 rust-version = "1.70"
 name = "graph-search-rs"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 description = "Graph algorithms: BFS, DFS, Dijkstra, Bellman-Ford, A*, topological sort, and Tarjan's SCC"
-license = "MIT OR Apache-2.0"
+license = "MIT"
+exclude = ["AGENT.md", "memory/", ".github/"]
 categories = ["algorithms", "data-structures"]
 keywords = ["graph", "bfs", "dijkstra", "astar", "topological"]
 repository = "https://github.com/SuperInstance/graph-search-rs"
