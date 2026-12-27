@@ -11,3 +11,4 @@ keywords = ["graph", "bfs", "dijkstra", "astar", "topological"]
 repository = "https://github.com/SuperInstance/graph-search-rs"
 documentation = "https://docs.rs/graph-search-rs"
 readme = "README.md"
+homepage = "https://github.com/SuperInstance/graph-search-rs"
