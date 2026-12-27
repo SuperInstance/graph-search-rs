@@ -1,3 +1,12 @@
+//!
+//! # Example
+//!
+//! ```
+//! fn main() {
+//!     println!("See tests/ for comprehensive examples");
+//! }
+//! ```
+//!
 #![doc = include_str!("../README.md")]
 
 use std::cmp::Reverse;

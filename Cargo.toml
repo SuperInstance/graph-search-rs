@@ -1,7 +1,7 @@
 [package]
 rust-version = "1.70"
 name = "graph-search-rs"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2021"
 description = "Graph algorithms: BFS, DFS, Dijkstra, Bellman-Ford, A*, topological sort, and Tarjan's SCC"
 license = "MIT"

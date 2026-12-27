@@ -240,6 +240,15 @@ In the SuperInstance fleet, `graph-search-rs` is used for:
 - **Community detection** — finding tightly-coupled agent groups via SCC
 - **Arbitrage detection** — negative cycle detection in economic models
 
+## Limitations
+
+This is a 0.x research-grade crate: the API may change between minor versions, and it has not been independently audited. Where results are numerical, they are computed in floating point with tolerances, so validate against your own references before relying on them in production.
+
+## Links
+
+- API docs: https://docs.rs/graph-search-rs
+- crates.io: https://crates.io/crates/graph-search-rs
+
 ## License
 
 MIT
