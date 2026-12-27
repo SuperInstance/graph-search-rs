@@ -9,6 +9,7 @@
 //!
 #![doc = include_str!("../README.md")]
 
+#![forbid(unsafe_code)]
 use std::cmp::Reverse;
 use std::collections::{BinaryHeap, VecDeque};
 
